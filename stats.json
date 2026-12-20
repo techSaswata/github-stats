@@ -1,16 +1,16 @@
 {
   "User": {
     "ContributionsCollection": {
-      "TotalCommitContributions": 673,
+      "TotalCommitContributions": 666,
       "TotalIssueContributions": 0,
       "TotalPullRequestContributions": 24,
       "TotalPullRequestReviewContributions": 0,
       "ContributionCalendar": {
-        "TotalContributions": 3193
+        "TotalContributions": 3149
       }
     },
     "Repositories": {
-      "TotalCount": 78,
+      "TotalCount": 80,
       "Nodes": [
         {
           "StargazerCount": 0,
@@ -2532,6 +2532,92 @@
                 "Node": {
                   "Name": "HTML",
                   "Color": "#e34c26"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "StargazerCount": 0,
+          "ForkCount": 0,
+          "Languages": {
+            "Edges": [
+              {
+                "Size": 1260659,
+                "Node": {
+                  "Name": "Python",
+                  "Color": "#3572A5"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "StargazerCount": 0,
+          "ForkCount": 0,
+          "Languages": {
+            "Edges": [
+              {
+                "Size": 6107,
+                "Node": {
+                  "Name": "Shell",
+                  "Color": "#89e051"
+                }
+              },
+              {
+                "Size": 249055,
+                "Node": {
+                  "Name": "JavaScript",
+                  "Color": "#f1e05a"
+                }
+              },
+              {
+                "Size": 1051670,
+                "Node": {
+                  "Name": "Python",
+                  "Color": "#3572A5"
+                }
+              },
+              {
+                "Size": 13229,
+                "Node": {
+                  "Name": "PowerShell",
+                  "Color": "#012456"
+                }
+              },
+              {
+                "Size": 1268749,
+                "Node": {
+                  "Name": "TypeScript",
+                  "Color": "#3178c6"
+                }
+              },
+              {
+                "Size": 24751,
+                "Node": {
+                  "Name": "CSS",
+                  "Color": "#663399"
+                }
+              },
+              {
+                "Size": 12057,
+                "Node": {
+                  "Name": "HTML",
+                  "Color": "#e34c26"
+                }
+              },
+              {
+                "Size": 1692,
+                "Node": {
+                  "Name": "NSIS",
+                  "Color": ""
+                }
+              },
+              {
+                "Size": 819,
+                "Node": {
+                  "Name": "Batchfile",
+                  "Color": "#C1F12E"
                 }
               }
             ]
